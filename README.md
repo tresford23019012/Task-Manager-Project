@@ -1,16 +1,58 @@
-# React + Vite
+# Tresify - Personal Productivity App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Student Information
+- Name: Tresford Chipili
+- Id number: 23019012
+- Module: INFS 202 Web design and development
+- Project: Midterm Frontend Project
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+# Project Description
+Tresify is a modern personal productivity web application built with React.
+It helps students manage their daily tasks, schedule their course modules,
+and plan their weekly gym sessions — all in one place.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Features
+- Task Manager — Add, view, edit, delete and complete tasks
+- Search & Filter — Search tasks by name and filter by category
+- Module Timetable — Schedule courses Monday to Friday, 8AM to 6PM
+- Gym Planner — Plan weekly workout sessions with editable cards
+- Modern UI — Dark mode with periwinkle color theme
+- Responsive — Works on desktop, tablet and mobile
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Technologies Used
+- React (Vite)
+- React Router DOM
+- CSS-in-JS (inline styles)
+- JavaScript (ES6+)
+- Node.js & npm
+
+---
+
+# Project Structure
+tresify/
+│
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   └── Taskcard.jsx
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── List.jsx
+│   │   ├── Details.jsx
+│   │   ├── AddTask.jsx
+│   │   ├── Timetable.jsx
+│   │   └── Gym.jsx
+│   ├── services/
+│   │   └── tasks.js
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── package.json
+└── README.md
